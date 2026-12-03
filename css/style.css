@@ -37,11 +37,15 @@ header {
     text-align: center;
 }
 nav {
-    border-top: 0.5px solid var(--wht);
-    border-bottom: 0.5px solid var(--wht);
-    padding: 15px 0px;
+    
+    padding: 15px 0px 0px;
+    position: sticky;
+    top: 0px;
+    background-color: #111;
+    z-index: 2;
     > div {
         display: flex;
+        justify-content: center;
         flex-wrap: wrap;
         gap: 15px 25px;
         font-weight: 600;
@@ -51,5 +55,43 @@ nav {
         background: linear-gradient(45deg, var(--main), var(--sec));
         padding: 10px;
         font-size: 0.9rem;
+        border-radius: 10px;
     }
+}
+#info {
+    position: sticky;
+    top: 0px;
+    background-color: #333;
+    z-index: 2;
+    padding-top: 24px;
+    margin-top: 24px;
+    background: linear-gradient(90deg, var(--acc), var(--blk));
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    > .sc > ul {
+        overflow-x: scroll;
+        width: 100%;
+        scrollbar-track-color: transparent;
+    }
+    > .sc > ul > li {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+    ul {
+        display: flex;
+        gap: 24px;
+        list-style-type: none;
+    }
+    li ul {
+        gap: 12px;
+        li {
+            flex: 1;
+            width: 100%;
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+
 }
