@@ -6,7 +6,9 @@
 :root {
     --main: #adbcef;
     --sec: #c8adf0;
-    --acc: #5116c6ed;
+    --acc: #4516c6;
+    --prio: #ff9900;
+    --prio-alt: #ffddab;
     --blk: #111;
     --wht: #eee;
     --grd: linear-gradient(to right, var(--main), var(--sec), var(--acc));
@@ -133,15 +135,31 @@ nav {
             padding: 5px 12px;
             border: 0.5px solid #111;
             border-image: 
-            linear-gradient(
-                60deg,
-                var(--main),
-                var(--wht), 
-                #222, 
-                #222, 
-                #222, 
-                var(--wht),
-                var(--sec)) 1;
+                linear-gradient(
+                    60deg,
+                    var(--main),
+                    var(--wht), 
+                    #222, 
+                    #222, 
+                    #222, 
+                    var(--wht),
+                    var(--sec)) 1
+                ;
+            &.prio {
+                /* border: 2px solid var(--prio); */
+                border-image: 
+                    linear-gradient(
+                        60deg,
+                        var(--prio),
+                        var(--prio-alt), 
+                        #222, 
+                        #222, 
+                        #222, 
+                        var(--prio-alt),
+                        var(--prio))
+                        1
+                    ;
+            }
         }
     }
     img {

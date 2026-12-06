@@ -44,19 +44,35 @@
                     but included somewhere else are special exceptions
                     for that particular item only.
                 </em>
+                <strong>
+                    Characters with this color are a priority of the rest.
+                </strong>
             </p>
             <ul>
+                <li id="general-list">
+                    <h4>General Concepts and Misc:</h4>
+                    <ul>
+                        <li>Cat theme</li>
+                        <li>Turtle theme</li>
+                        <li>Frog theme</li>
+                        <li>Lara Croft</li>
+                        <li>Scarlet Witch</li>
+                        <li>The Sims</li>
+                        <li>Pumpkins!</li>
+                        <li>Melons!</li>
+                    </ul>
+                </li>
                 <li class="bleach" data-series="bleach">
                     <h4>Bleach</h4>
                     <ul>
-                        <li data-char="ichigo">
+                        <li data-char="ichigo" class="prio">
                             Ichigo Kurosaki
                             <img
                                 src="images/ichigo.png"
                                 alt="character."
                             >
                         </li>
-                        <li data-char="grimm">
+                        <li data-char="grimm" class="prio">
                             Grimmjow Jaegerjaques
                             <img
                                 src="images/grimmjow.png"
@@ -68,14 +84,14 @@
                 <li class="genshin" data-series="genshin">
                     <h4>Genshin Impact</h4>
                     <ul>
-                        <li data-char="wrio">
+                        <li data-char="wrio" class="prio">
                             Wriothesley
                             <img
                                 src="images/wrio.png"
                                 alt="character."
                             >
                         </li>
-                        <li data-char="gorou">
+                        <li data-char="gorou" class="prio">
                             Gorou
                             <img
                                 src="images/gorou.webp"
@@ -96,7 +112,7 @@
                                 alt="character."
                             >
                         </li>
-                        <li data-char="mitya">
+                        <li data-char="mitya" class="prio">
                             Mitya
                             <img
                                 src="images/mitya.webp"
@@ -117,7 +133,7 @@
                                 alt="character."
                             >
                         </li>
-                        <li data-char="lohen">
+                        <li data-char="lohen" class="prio">
                             Lohen
                             <img
                                 src="images/lohen.png"
@@ -133,10 +149,50 @@
                         </li>
                     </ul>
                 </li>
+                <li class="tekken" data-series="tekken">
+                    <h4>Tekken</h4>
+                    <ul>
+                        <li data-char="lili" class="prio">
+                            Lili
+                            <img
+                                src="images/lili.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="xiaoyu" class="prio">
+                            Ling Xiaoyu
+                            <img
+                                src="images/gorou.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="christie" class="prio">
+                            Christie Monteiro
+                            <img
+                                src="images/christie.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="king">
+                            King
+                            <img
+                                src="images/king.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="a-king">
+                            Armor King
+                            <img
+                                src="images/armorking.png"
+                                alt="character."
+                            >
+                        </li>
+                    </ul>
+                </li>
                 <li class="zzz" data-series="zzz">
                     <h4>Zenless Zone Zero</h4>
                     <ul>
-                        <li data-char="manato">
+                        <li data-char="manato" class="prio">
                             Komano Manato
                             <img
                                 src="images/manato.webp"
@@ -150,7 +206,7 @@
                                 alt="character."
                             >
                         </li>
-                        <li data-char="banyue">
+                        <li data-char="banyue" class="prio">
                             Banyue
                             <img
                                 src="images/banyue.webp"
@@ -164,7 +220,7 @@
                                 alt="character."
                             >
                         </li>
-                        <li data-char="seth">
+                        <li data-char="seth" class="prio">
                             Seth Lowell
                             <img
                                 src="images/seth.webp"
@@ -183,7 +239,7 @@
                 <li class="hsr" data-series="hsr">
                     <h4>Honkai: Star Rail</h4>
                     <ul>
-                        <li class="multi-img" data-char="danheng">
+                        <li class="multi-img prio" data-char="danheng">
                             Dan Heng (any form)
                             <img
                                 src="images/dh.webp"
@@ -198,21 +254,21 @@
                                 alt="character."
                             >
                         </li>
-                        <li data-char="phainon">
+                        <li data-char="phainon" class="prio">
                             Phainon (any form)
                             <img
                                 src="images/phainon.webp"
                                 alt="character."
                             >
                         </li>
-                        <li data-char="mydei">
+                        <li data-char="mydei" class="prio">
                             Mydei
                             <img
                                 src="images/mydei.webp"
                                 alt="character."
                             >
                         </li>
-                        <li data-char="ashveil">
+                        <li data-char="ashveil" class="prio">
                             Ashveil
                             <img
                                 src="images/ashveil.webp"
@@ -240,7 +296,7 @@
                                 alt="character."
                             >
                         </li>
-                        <li data-char="aglaea">
+                        <li data-char="aglaea" class="prio">
                             Aglaea
                             <img
                                 src="images/aglaea.webp"
@@ -249,18 +305,93 @@
                         </li>
                     </ul>
                 </li>
-                <li class="da" data-series="da">
-                    <h4>Dragon Age</h4>
+                <li class="jjk" data-series="jjk">
+                    <h4>Jujutsu Kaisen</h4>
                     <ul>
-                        <li data-char="davrin">
-                            Davrin
+                        <li data-char="gojo" class="prio">
+                            Gojo Satoru
+                            <img
+                                src="images/gojo.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="gojo" class="prio">
+                            Nanami Kento
+                            <img
+                                src="images/nanami.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="yuuji" class="prio">
+                            Yuuji Itadori
+                            <img
+                                src="images/yuuji.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="megumi" class="prio">
+                            Megumi Fushiguro
+                            <img
+                                src="images/megumi.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="gojo">
+                            Toji Fushiguro
+                            <img
+                                src="images/toji.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="choso">
+                            Choso
+                            <img
+                                src="images/choso.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="makin" class="prio">
+                            Maki Zenin
+                            <img
+                                src="images/nanami.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="sukuna" class="prio">
+                            Sukuna
+                            <img
+                                src="images/sukuna.png"
+                                alt="character."
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li class="frieren" data-series="freiren">
+                    <h4>Frieren</h4>
+                    <ul>
+                        <li data-char="stark" class="prio">
+                            Stark
                             <img
                                 src="images/davrin.png"
                                 alt="character."
                             >
                         </li>
-                        <li data-char="lucanis">
-                            Lucanis Dellamort
+                        <li data-char="himmel" class="prio">
+                            Himmel
+                            <img
+                                src="images/lucanis.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="fern" class="prio">
+                            Fern
+                            <img
+                                src="images/lucanis.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="frie" class="prio">
+                            Frieren
                             <img
                                 src="images/lucanis.png"
                                 alt="character."
@@ -313,17 +444,84 @@
                         </li>
                     </ul>
                 </li>
-                <li id="general-list">
-                    <h4>General Concepts and Misc:</h4>
+                <li class="other-chars" data-series="other">
+                    <h4>All Other Character</h4>
                     <ul>
-                        <li>Cat theme</li>
-                        <li>Turtle theme</li>
-                        <li>Frog theme</li>
-                        <li>Lara Croft</li>
-                        <li>Scarlet Witch</li>
-                        <li>The Sims</li>
-                        <li>Pumpkins!</li>
-                        <li>Melons!</li>
+                        <li data-char="davrin" data-series="da" class="prio">
+                            Davrin
+                            <img
+                                src="images/davrin.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="lucanis" data-series="da">
+                            Lucanis Dellamort
+                            <img
+                                src="images/lucanis.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="yoshiki" data-series="tshd">
+                            Yoshiki
+                            <img
+                                src="images/yoshiki.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="mitsuri" data-series="demonslayer">
+                            Mitsuri Kanroji
+                            <img
+                                src="images/mitsuri.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="hinata" data-series="haikyuu">
+                            Shoyo Hinata
+                            <img
+                                src="images/hinato.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="kuroo" data-series="haikyuu">
+                            Kuroo Tetsuro
+                            <img
+                                src="images/kuroo.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li 
+                            data-char="hua"
+                            data-series="heavens"
+                            class="prio"
+                        >
+                            Hua Cheng
+                            <img
+                                src="images/hua.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li 
+                            data-char="xie"
+                            data-series="heavens"
+                            class="prio"
+                        >
+                            Xie Lian
+                            <img
+                                src="images/xie.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li 
+                            data-char="yumeko"
+                            data-series="kakegurui"
+                            class="prio"
+                        >
+                            Yumeko Jabami
+                            <img
+                                src="images/yumeko.png"
+                                alt="character."
+                            >
+                        </li>
                     </ul>
                 </li>
             </ul>
@@ -370,10 +568,16 @@
                 <ul class="container">
                     <li>
                         <a
+                            href="https://www.amazon.com/s?k=nendoroid&crid=MP52DX71L6GM&sprefix=nendoroi%2Caps%2C181"
+                            target="_blank"
+                        >
+                            Nendoroids or Nendoroid Doll <em>(Available Now)</em>
+                        </a>
+                        <a
                             href="https://www.goodsmile.com/en"
                             target="_blank"
                         >
-                            Nendoroids or Nendoroid Doll
+                            Nendoroids or Nendoroid Doll <em>(Preorders)</em>
                         </a>
                         <div>
                             <button data-filter="nendoroid">
