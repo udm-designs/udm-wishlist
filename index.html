@@ -2,8 +2,14 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="css/style.css">
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        >
+        <link
+            rel="stylesheet"
+            href="css/style.css"
+        >
         <title>Unique's Wondrous Wishlist</title>
     </head>
     <body>
@@ -14,136 +20,369 @@
             <div class="sc">
                 <a href="#priority">Priority / Must-Haves</a>
                 <a href="#budget">Budget Tings</a>
+                <a href="#bus">Money Endeavours</a>
                 <a href="#crafts">Crafty Hijinks</a>
-                <a href="#budget">Wealthy Gyal Tings</a>
+                <a href="#rich">Wealthy Gyal Tings</a>
                 <a href="#tools">Tools & Devices</a>
                 <a href="#games">Video Games</a>
                 <a href="#coll">Collectables</a>
                 <a href="#evr">Everyday Living</a>
                 <a href="#trinks">Trinkets & Misc</a>
             </div>
-            <div id="info">
-                <div class="sc">
-                    <p>
-                        For merch and collectibles, look out for these characters or
-                        concepts:
-                    </p>
+            <button id="chars-concepts" data-filter="all">
+                See Characters & Concepts Wanted
+            </button>
+        </nav>
+        <dialog id="info">
+            <button class="close">X</button>
+            <p>
+                For merch and collectibles, look out for these
+                characters or concepts! Always excited to be receiving any
+                of the characters or concepts listed here.
+                <em>
+                    Any characters not included here
+                    but included somewhere else are special exceptions
+                    for that particular item only.
+                </em>
+            </p>
+            <ul>
+                <li class="bleach" data-series="bleach">
+                    <h4>Bleach</h4>
                     <ul>
-                        <li>
-                            <strong>Bleach</strong>
-                            <ul>
-                                <li>Ichigo Kurosaki</li>
-                                <li>Grimmjow Jaegerjaques</li>
-                            </ul>
+                        <li data-char="ichigo">
+                            Ichigo Kurosaki
+                            <img
+                                src="images/ichigo.png"
+                                alt="character."
+                            >
                         </li>
-                        <li>
-                            <strong>Genshin Impact</strong>
-                            <ul>
-                                <li>Wriothesley</li>
-                                <li>Gorou</li>
-                                <li>Lyney</li>
-                                <li>Kinich</li>
-                                <li>Mitya</li>
-                                <li>Valeriy</li>
-                                <li>Raiden Shogun</li>
-                            </ul>
-                        </li>
-                        <li>
-                            <strong>Zenless Zone Zero</strong>
-                            <ul>
-                                <li>Komano Manato</li>
-                                <li>Lighter</li>
-                                <li>Banyue</li>
-                                <li>Harumasa</li>
-                                <li>Seth Lowell</li>
-                                <li>Severian Lowell</li>
-                            </ul>
-                        </li>
-                        <li>
-                            <strong>Honkai: Star Rail</strong>
-                            <ul>
-                                <li>Dan Heng (any form)</li>
-                                <li>Phainon (any form)</li>
-                                <li>Mydei</li>
-                                <li>Ashveil</li>
-                                <li>Blade</li>
-                                <li>Dr. Ratio</li>
-                                <li>Aglaea</li>
-                            </ul>
-                        </li>
-                        <li>
-                            <strong>Resident Evil</strong>
-                            <ul>
-                                <li>Chris Redfield</li>
-                                <li>Ada Wong</li>
-                                <li>Jill Valentine</li>
-                            </ul>
-                        </li>
-                        <li>
-                            <strong>General Concepts and Misc:</strong>
-                            <ul>
-                                <li>Cat theme</li>
-                                <li>Turtle theme</li>
-                                <li>Frog theme</li>
-                                <li>Lara Croft</li>
-                                <li>Scarlet Witch</li>
-                                <li>The Sims</li>
-                            </ul>
+                        <li data-char="grimm">
+                            Grimmjow Jaegerjaques
+                            <img
+                                src="images/grimmjow.png"
+                                alt="character."
+                            >
                         </li>
                     </ul>
-                </div>
-            </div>
-        </nav>
-        
+                </li>
+                <li class="genshin" data-series="genshin">
+                    <h4>Genshin Impact</h4>
+                    <ul>
+                        <li data-char="wrio">
+                            Wriothesley
+                            <img
+                                src="images/wrio.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="gorou">
+                            Gorou
+                            <img
+                                src="images/gorou.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="lyney">
+                            Lyney
+                            <img
+                                src="images/lyney.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="kinich">
+                            Kinich
+                            <img
+                                src="images/kinich.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="mitya">
+                            Mitya
+                            <img
+                                src="images/mitya.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="valeriy">
+                            Valeriy
+                            <img
+                                src="images/valeriy.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="itto">
+                            Arataki Itto
+                            <img
+                                src="images/itto.avif"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="lohen">
+                            Lohen
+                            <img
+                                src="images/lohen.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="raiden">
+                            Raiden Shogun
+                            <img
+                                src="images/raiden.png"
+                                alt="character."
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li class="zzz" data-series="zzz">
+                    <h4>Zenless Zone Zero</h4>
+                    <ul>
+                        <li data-char="manato">
+                            Komano Manato
+                            <img
+                                src="images/manato.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="lighter">
+                            Lighter
+                            <img
+                                src="images/lighter.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="banyue">
+                            Banyue
+                            <img
+                                src="images/banyue.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="harumasa">
+                            Harumasa
+                            <img
+                                src="images/harumasa.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="seth">
+                            Seth Lowell
+                            <img
+                                src="images/seth.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="severian">
+                            Severian Lowell
+                            <img
+                                src="images/severian.webp"
+                                alt="character."
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li class="hsr" data-series="hsr">
+                    <h4>Honkai: Star Rail</h4>
+                    <ul>
+                        <li class="multi-img" data-char="danheng">
+                            Dan Heng (any form)
+                            <img
+                                src="images/dh.webp"
+                                alt="character."
+                            >
+                            <img
+                                src="images/dhpt.webp"
+                                alt="character."
+                            >
+                            <img
+                                src="images/dhil.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="phainon">
+                            Phainon (any form)
+                            <img
+                                src="images/phainon.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="mydei">
+                            Mydei
+                            <img
+                                src="images/mydei.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="ashveil">
+                            Ashveil
+                            <img
+                                src="images/ashveil.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="blade">
+                            Blade
+                            <img
+                                src="images/blade.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="ratio">
+                            Dr. Ratio
+                            <img
+                                src="images/drratio.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="sampo">
+                            Sampo
+                            <img
+                                src="images/sampo.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="aglaea">
+                            Aglaea
+                            <img
+                                src="images/aglaea.webp"
+                                alt="character."
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li class="da" data-series="da">
+                    <h4>Dragon Age</h4>
+                    <ul>
+                        <li data-char="davrin">
+                            Davrin
+                            <img
+                                src="images/davrin.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="lucanis">
+                            Lucanis Dellamort
+                            <img
+                                src="images/lucanis.png"
+                                alt="character."
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li class="re" data-series="re">
+                    <h4>Resident Evil</h4>
+                    <ul>
+                        <li data-char="chris">
+                            Chris Redfield
+                            <img
+                                src="images/chris-redfield.png"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="ada">
+                            Ada Wong
+                            <img
+                                src="images/ada.png"
+                                alt="character."
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li class="given" data-series="given">
+                    <h4>Given</h4>
+                    <ul>
+                        <li data-char="uenoyama">
+                            Uenoyama Ritsuka
+                            <img
+                                src="images/uenoyama.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="mafuyu">
+                            Mafuyu Sato
+                            <img
+                                src="images/mafuyu.webp"
+                                alt="character."
+                            >
+                        </li>
+                        <li data-char="akihiko">
+                            Akihiko Kaji
+                            <img
+                                src="images/akihiko.webp"
+                                alt="character."
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li id="general-list">
+                    <h4>General Concepts and Misc:</h4>
+                    <ul>
+                        <li>Cat theme</li>
+                        <li>Turtle theme</li>
+                        <li>Frog theme</li>
+                        <li>Lara Croft</li>
+                        <li>Scarlet Witch</li>
+                        <li>The Sims</li>
+                        <li>Pumpkins!</li>
+                        <li>Melons!</li>
+                    </ul>
+                </li>
+            </ul>
+        </dialog>
+
         <main>
-            <section id="priority">
+            <section id="priority" class="sc">
+                <h2>Priority and Must-Haves</h2>
                 <ol class="container">
                     <li>
-                        <a href="https://www.amazon.com/gp/product/B0D12QB6NQ/ref=ox_sc_saved_title_2?smid=A2WWHQ25ENKVJ1&psc=1">
+                        <a href="#bus">
+                            Help Me Make Money by Getting Something from Money
+                            Endeavours section!
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://www.amazon.com/gp/product/B0D12QB6NQ/ref=ox_sc_saved_title_2?smid=A2WWHQ25ENKVJ1&psc=1"
+                            target="_blank"
+                        >
                             Elegoo Saturn 3 OR 4 Resin 3D Printer
                         </a>
                     </li>
                     <li>
-                        <a href="https://www.arzopa.com/products/z1fc-16-1-fhd-144hz-portable-monitor">
+                        <a
+                            href="https://www.arzopa.com/products/z1fc-16-1-fhd-144hz-portable-monitor"
+                            target="_blank"
+                        >
                             Arzopa Portable Gaming Monitor
                         </a>
                     </li>
                     <li>
-                        <a href="https://www.marvelousdesigner.com/">
-                            Marvelous Designer 
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#">
-
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#">
-
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#">
-
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#">
-
+                        <a
+                            href="https://www.marvelousdesigner.com/"
+                            target="_blank"
+                        >
+                            Marvelous Designer
                         </a>
                     </li>
                 </ol>
             </section>
-            <section id="coll">
+            <section id="coll" class="sc">
+                <h2>Collectibles</h2>
                 <ul class="container">
                     <li>
-                        <a href="https://www.goodsmile.com/en">
+                        <a
+                            href="https://www.goodsmile.com/en"
+                            target="_blank"
+                        >
                             Nendoroids or Nendoroid Doll
                         </a>
+                        <div>
+                            <button data-filter="nendoroid">
+                                See Wanted Characters
+                            </button>   
+                        </div>
                         <ul>
                             <li>
-                                GIVEN (Ritsuka Uenoyama, Mafuyu Sato, Akihiko 
+                                GIVEN (Ritsuka Uenoyama, Mafuyu Sato, Akihiko
                                 Kaji, Haruki Nakayama)
                             </li>
                             <li>
@@ -152,13 +391,13 @@
                                 Mitya, Yanfei, Kinich, Zibai, Yae Miko)
                             </li>
                             <li>
-                                Zenless Zone Zero (Komano Manato, Lighter, Seth 
-                                Lowell, Banyue, Severian Lowell, Velina, Astra 
+                                Zenless Zone Zero (Komano Manato, Lighter, Seth
+                                Lowell, Banyue, Severian Lowell, Velina, Astra
                                 Yao, Billy, Harumasa)
                             </li>
                             <li>
-                                Honkai: Star Rail (Dan Heng(any form), Mydei, 
-                                Phainon(any ver.), Ashveil, Blade, Hyacine, 
+                                Honkai: Star Rail (Dan Heng(any form), Mydei,
+                                Phainon(any ver.), Ashveil, Blade, Hyacine,
                                 Aglaea, Sparkle, Sunday, Moze, Dr. Ratio)
                             </li>
                             <li>
@@ -179,5 +418,6 @@
                 </ul>
             </section>
         </main>
+        <script src="js/main.js"></script>
     </body>
 </html>
