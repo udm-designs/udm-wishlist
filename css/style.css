@@ -104,12 +104,15 @@ nav {
     &::backdrop {
         backdrop-filter: blur(10px);
     }
-    em {
+    em, strong {
         display: block;
         font-size: 0.9rem;
         margin-top: 12px;
         color: var(--main);
         text-align: center;
+    }
+    strong {
+        color: var(--prio);
     }
     > ul {
         list-style-type: none;
@@ -146,7 +149,7 @@ nav {
                     var(--sec)) 1
                 ;
             &.prio {
-                /* border: 2px solid var(--prio); */
+                color: var(--prio-alt);
                 border-image: 
                     linear-gradient(
                         60deg,
