@@ -181,6 +181,50 @@ nav {
     }
 }
 
+/* MAIN */
+main.sc {
+    max-width: 700px;
+    padding-bottom: 40px;
+}
+main section {
+    margin: 24px 0px;
+    h2, p {
+        margin-bottom: 12px;
+    }
+    p {
+        font-style: italic;
+    }
+    ol, ul {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    li a {
+        vertical-align: middle;
+        font-weight: 600;
+        + a, + button {
+            margin-top: 12px;
+        }
+        + a {
+            display: inline-block;
+            font-size: 0.9rem;
+            margin-top: 6px;
+        }
+    }
+    .sbs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        align-items: center;
+        div {
+            flex: 1;
+        }
+        button {
+            width: max-content;
+        }
+    }
+}
+
 @media screen and (max-width: 768px) {
 
 }
