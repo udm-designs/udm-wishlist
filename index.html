@@ -32,6 +32,9 @@
             <button id="chars-concepts" data-filter="all">
                 See Characters & Concepts Wanted
             </button>
+            <button id="collapse">
+                Collapse Nav
+            </button>
         </nav>
         <dialog id="info">
             <button class="close">X</button>
@@ -156,14 +159,14 @@
                         <li data-char="lili" class="prio">
                             Lili
                             <img
-                                src="images/lili.png"
+                                src="images/lili.webp"
                                 alt="character."
                             >
                         </li>
                         <li data-char="xiaoyu" class="prio">
                             Ling Xiaoyu
                             <img
-                                src="images/gorou.webp"
+                                src="images/xiaoyu.png"
                                 alt="character."
                             >
                         </li>
@@ -184,7 +187,7 @@
                         <li data-char="a-king">
                             Armor King
                             <img
-                                src="images/armorking.png"
+                                src="images/a-king.png"
                                 alt="character."
                             >
                         </li>
@@ -312,14 +315,14 @@
                         <li data-char="gojo" class="prio">
                             Gojo Satoru
                             <img
-                                src="images/gojo.png"
+                                src="images/gojo.webp"
                                 alt="character."
                             >
                         </li>
                         <li data-char="gojo" class="prio">
                             Nanami Kento
                             <img
-                                src="images/nanami.png"
+                                src="images/nanami.webp"
                                 alt="character."
                             >
                         </li>
@@ -330,38 +333,31 @@
                                 alt="character."
                             >
                         </li>
-                        <li data-char="megumi" class="prio">
+                        <li data-char="megumi">
                             Megumi Fushiguro
                             <img
-                                src="images/megumi.png"
-                                alt="character."
-                            >
-                        </li>
-                        <li data-char="gojo">
-                            Toji Fushiguro
-                            <img
-                                src="images/toji.png"
+                                src="images/megumi.webp"
                                 alt="character."
                             >
                         </li>
                         <li data-char="choso">
                             Choso
                             <img
-                                src="images/choso.png"
+                                src="images/choso.webp"
                                 alt="character."
                             >
                         </li>
-                        <li data-char="makin" class="prio">
+                        <li data-char="maki">
                             Maki Zenin
                             <img
-                                src="images/nanami.png"
+                                src="images/maki.webp"
                                 alt="character."
                             >
                         </li>
-                        <li data-char="sukuna" class="prio">
+                        <li data-char="sukuna">
                             Sukuna
                             <img
-                                src="images/sukuna.png"
+                                src="images/sukuna.webp"
                                 alt="character."
                             >
                         </li>
@@ -373,28 +369,28 @@
                         <li data-char="stark" class="prio">
                             Stark
                             <img
-                                src="images/davrin.png"
+                                src="images/stark.webp"
                                 alt="character."
                             >
                         </li>
                         <li data-char="himmel" class="prio">
                             Himmel
                             <img
-                                src="images/lucanis.png"
+                                src="images/himmel.webp"
                                 alt="character."
                             >
                         </li>
                         <li data-char="fern" class="prio">
                             Fern
                             <img
-                                src="images/lucanis.png"
+                                src="images/fern.webp"
                                 alt="character."
                             >
                         </li>
                         <li data-char="frie" class="prio">
                             Frieren
                             <img
-                                src="images/lucanis.png"
+                                src="images/frieren.webp"
                                 alt="character."
                             >
                         </li>
@@ -465,28 +461,28 @@
                         <li data-char="yoshiki" data-series="tshd">
                             Yoshiki
                             <img
-                                src="images/yoshiki.png"
+                                src="images/yoshiki.webp"
                                 alt="character."
                             >
                         </li>
-                        <li data-char="mitsuri" data-series="demonslayer">
-                            Mitsuri Kanroji
+                        <li data-char="hikaru" data-series="tshd">
+                            Hikaru
                             <img
-                                src="images/mitsuri.png"
+                                src="images/hikaru.webp"
                                 alt="character."
                             >
                         </li>
                         <li data-char="hinata" data-series="haikyuu">
                             Shoyo Hinata
                             <img
-                                src="images/hinato.png"
+                                src="images/hinata.png"
                                 alt="character."
                             >
                         </li>
                         <li data-char="kuroo" data-series="haikyuu">
                             Kuroo Tetsuro
                             <img
-                                src="images/kuroo.png"
+                                src="images/kuroo.avif"
                                 alt="character."
                             >
                         </li>
@@ -495,9 +491,9 @@
                             data-series="heavens"
                             class="prio"
                         >
-                            Hua Cheng
+                            Hua Cheng / San Lang
                             <img
-                                src="images/hua.png"
+                                src="images/hua.webp"
                                 alt="character."
                             >
                         </li>
@@ -508,18 +504,7 @@
                         >
                             Xie Lian
                             <img
-                                src="images/xie.png"
-                                alt="character."
-                            >
-                        </li>
-                        <li 
-                            data-char="yumeko"
-                            data-series="kakegurui"
-                            class="prio"
-                        >
-                            Yumeko Jabami
-                            <img
-                                src="images/yumeko.png"
+                                src="images/xie.webp"
                                 alt="character."
                             >
                         </li>
@@ -595,39 +580,36 @@
                 </ul>
             </section>
             <section id="coll">
-                <h2>Collectibles</h2>
+                <div class="sbs">
+                    <h2>Collectibles</h2>
+                    <button data-filter="nendoroid">
+                        See Wanted Characters
+                    </button>  
+                </div>
                 <ul class="container">
-                    <li class="sbs">
-                        <div>
-                            <a
-                                href="https://www.amazon.com/s?k=nendoroid&crid=MP52DX71L6GM&sprefix=nendoroi%2Caps%2C181"
-                                target="_blank"
-                            >
-                                Nendoroids or Nendoroid Doll 
-                                <em>(Available Now)</em>
-                            </a>
-                            <a
-                                href="https://www.goodsmile.com/en"
-                                target="_blank"
-                            >
-                                Nendoroids or Nendoroid Doll 
-                                <em>(Preorders)</em>
-                            </a>
-                        </div>
-                        <button data-filter="nendoroid">
-                            See Wanted Characters
-                        </button>   
+                    <li>
+                        <a
+                            href="https://www.amazon.com/s?k=nendoroid&crid=MP52DX71L6GM&sprefix=nendoroi%2Caps%2C181"
+                            target="_blank"
+                        >
+                            Nendoroids or Nendoroid Doll 
+                            <em>(Available Now)</em>
+                        </a>
+                        <a
+                            href="https://www.goodsmile.com/en"
+                            target="_blank"
+                        >
+                            Nendoroids or Nendoroid Doll 
+                            <em>(Preorders)</em>
+                        </a>
                     </li>
-                    <li class="sbs">
+                    <li>
                         <a
                             href="https://www.amazon.com/s?k=q+posket"
                             target="_blank"
                         >
                             Q-Posket Figures
                         </a>
-                        <button data-filter="qposket">
-                            See Wanted Characters
-                        </button>   
                     </li>
                     <li>
                         <a 
@@ -782,9 +764,19 @@
                 </ul>
             </section>
             <section id="games">
-                <h2>Video Games</h2>
-                <p><strong>PSN:</strong> himnbology</p>
-                <p><strong>STEAM:</strong> savourypalette</p>
+                <h2>Games & Fun</h2>
+                <p>
+                    <strong>STEAM:</strong> savourypalette
+                    <a
+                        href="https://store.steampowered.com/wishlist/id/savourypalette/?st=16065578046893790952"
+                        target="_blank"
+                    >
+                        Steam WishList
+                    </a>
+                </p>
+                <p>
+                    <strong>PSN:</strong> himbology
+                </p>
                 <ul class="container">
                     <li>
                         <a

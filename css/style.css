@@ -56,8 +56,20 @@ button:not(.close) {
     font-size: 1.25rem;
     color: #eee;
     margin-bottom: 12px;
+    padding: 5px 10px;
     border: none;
     cursor: pointer;
+    position: sticky;
+    top: 0px;
+    background-color: #1115;
+    backdrop-filter: blur(20px);
+    border-radius: 10px;
+    transition: box-shadow 0.5s, background-color 0.5s, color 0.5s;
+    &:hover {
+        box-shadow: 2px 2px 3px #1115;
+        background-color: #c8adf0;
+        color: #4516c6;
+    }
 }
 
 header {
@@ -65,13 +77,13 @@ header {
     text-align: center;
 }
 nav {
-    padding: 15px 0px 0px;
     position: sticky;
     top: 0px;
     background-color: #111;
     z-index: 2;
-    > div {
+    > div.sc {
         display: flex;
+        padding: 24px 0px;
         justify-content: center;
         align-items: center;
         flex-wrap: wrap;
@@ -81,10 +93,15 @@ nav {
     a {
         font-size: 0.9rem;
     }
-    #chars-concepts {
+    #chars-concepts, #collapse {
         width: 100%;
         border-radius: 0px;
-        margin: 15px 0px;
+    }
+    #collapse {
+        padding: 10px 0px;
+        background: var(--acc);
+        color: var(--wht);
+        display: none;
     }
 }
 
@@ -191,13 +208,21 @@ main section {
     h2, p {
         margin-bottom: 12px;
     }
+    button {
+        margin-bottom: 12px;
+    }
     p {
         font-style: italic;
     }
     ol, ul {
         display: flex;
-        flex-direction: column;
+        flex-wrap: wrap;
         gap: 12px;
+        list-style-position: inside;
+        > li {
+            flex: 1;
+            min-width: 300px;
+        }
     }
     li a {
         vertical-align: middle;
@@ -216,15 +241,13 @@ main section {
         flex-wrap: wrap;
         gap: 24px;
         align-items: center;
-        div {
-            flex: 1;
-        }
-        button {
-            width: max-content;
-        }
     }
 }
 
 @media screen and (max-width: 768px) {
-
+    nav {
+        #collapse {
+            display: block;
+        }
+    }
 }
