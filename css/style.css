@@ -233,6 +233,12 @@ main section {
             margin-top: 80px;
         }
     }
+    &#priority em {
+        display: inline-block;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #444;
+    }
     button {
         margin-bottom: 12px;
     }
@@ -309,6 +315,13 @@ main section {
     nav {
         #collapse {
             display: block;
+        }
+    }
+    main section {
+        h2 {
+            + button {
+                margin-top: 0px;
+            }
         }
     }
 }
