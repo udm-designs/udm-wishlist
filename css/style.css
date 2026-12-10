@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oi&family=Staatliches&display=swap');
 * {
     margin: 0px;
     padding: 0px;
@@ -14,19 +15,19 @@
     --grd: linear-gradient(to right, var(--main), var(--sec), var(--acc));
 }
 body {
-    font-family: sans-serif;
+    font-family: "Montserrat", sans-serif;
     font-size: 1.125rem;
-    background-color: var(--blk);
-    color: var(--wht);
+    background-color: var(--wht);
+    color: var(--blk);
 }
 a {
     text-decoration: none;
     display: inline-block;
     padding: 0.05rem;
-    color: var(--wht);
+    color: var(--blk);
     transition: color 0.5s;
     &:hover {
-        color: var(--sec);
+        color: var(--acc);
     }
 }
 .sc {
@@ -79,7 +80,7 @@ header {
 nav {
     position: sticky;
     top: 0px;
-    background-color: #111;
+    background-color: var(--wht);
     z-index: 2;
     > div.sc {
         display: flex;
@@ -120,6 +121,7 @@ nav {
     overflow-y: scroll;
     &::backdrop {
         backdrop-filter: blur(10px);
+        background-color: #1115;
     }
     em, strong {
         display: block;
@@ -181,6 +183,7 @@ nav {
                     ;
             }
             &.uno {
+                font-weight: 600;
                 border-width: 2px;
                 border-image: 
                     linear-gradient(
@@ -217,7 +220,6 @@ nav {
 
 /* MAIN */
 main.sc {
-    max-width: 700px;
     padding-bottom: 40px;
 }
 main section {
@@ -225,11 +227,21 @@ main section {
     h2, p {
         margin-bottom: 12px;
     }
+    h2 {
+        margin-top: 80px;
+        + button {
+            margin-top: 80px;
+        }
+    }
     button {
         margin-bottom: 12px;
     }
     p {
         font-style: italic;
+    }
+    p a {
+        font-weight: 600;
+        text-decoration: 2px underline var(--acc);
     }
     ol, ul {
         display: flex;
@@ -239,11 +251,43 @@ main section {
         > li {
             flex: 1;
             min-width: 300px;
+            box-shadow: 3px 3px 5px #1112;
+            padding: 24px;
+            border: 2px solid var(--wht);
+            transition: 
+                background-color 0.5s, 
+                border-color 0.5s,
+                border-image 0.5s;
+            &:has(a) {
+                border-color: var(--acc);
+                border-width: 0.5px;
+                border-image: 
+                linear-gradient(
+                    60deg,
+                    var(--acc),
+                    var(--main), 
+                    var(--wht), 
+                    var(--wht), 
+                    var(--wht), 
+                    var(--main),
+                    var(--acc)) 1
+                ;
+            }
+            &:hover {
+                background-color: var(--main);
+                border-color: var(--acc);
+                border-image: none;
+            }
         }
+    }
+    ol li::marker {
+        font-size: 0.9rem;
+        font-weight: 800;
+        content: counter(list-item) " ";
     }
     li a {
         vertical-align: middle;
-        font-weight: 600;
+        font-weight: 500;
         + a, + button {
             margin-top: 12px;
         }
