@@ -284,6 +284,17 @@ main section {
                 border-color: var(--acc);
                 border-image: none;
             }
+            &:has(ol) {
+                flex: 100%;
+                ol {
+                    display: flex;
+                    flex-wrap: wrap;
+                }
+                &:hover {
+                    background-color: var(--wht);
+                    border-color: var(--prio);
+                }
+            }
         }
     }
     ol li::marker {
